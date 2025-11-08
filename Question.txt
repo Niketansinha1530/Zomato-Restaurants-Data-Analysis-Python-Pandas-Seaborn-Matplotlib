@@ -1,0 +1,41 @@
+🧩 1. Descriptive Analysis (Basic Insights)
+
+Focus on summarizing data:
+
+Top 10 cities with most restaurants
+
+Average rating per city
+
+Most common establishment types
+
+Most popular cuisines
+
+Average cost for two by city
+
+Relationship between cost and rating
+
+🔄 2. Comparative / Relationship Analysis
+
+Try to find patterns and relationships:
+
+Do expensive restaurants get higher ratings?
+
+Which cuisines get the best ratings?
+
+Which type of establishment has the highest votes?
+
+Does delivery availability affect ratings?
+
+Correlation between votes and ratings
+
+📈 3. Geographical & Service Insights
+
+Use location and service-based data:
+
+Map of top-rated restaurants using latitude/longitude (with libraries like folium or plotly)
+
+City/locality heatmap for average cost or rating
+
+% of restaurants offering delivery vs. dine-in
+
+Which cities have the highest price range restaurants?
